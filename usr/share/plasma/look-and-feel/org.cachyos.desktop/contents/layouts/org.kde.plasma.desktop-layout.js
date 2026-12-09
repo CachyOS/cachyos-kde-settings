@@ -1,8 +1,8 @@
 var panel = new Panel
 var panelScreen = panel.screen
 
-// Round up to next highest even number since the Panel size widget only displays even numbers
-panel.height = 2 * Math.ceil(gridUnit * 2.5 / 2)
+// Slightly slimmer than upstream default (~40px at 10pt font) to pair cleanly with floating panel gap
+panel.height = 2 * Math.round(gridUnit * 2.2 / 2)
 panel.floating = true
 
 // Restrict horizontal panel to a maximum size of a 21:9 monitor
