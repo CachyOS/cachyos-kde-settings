@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "admin@cachyos.org",
+                "Name": "CachyOS Team"
+            }
+        ],
+        "Id": "CachyOS-North",
+        "License": "GPL-2.0-or-later",
+        "Name": "CachyOS North"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "admin@cachyos.org",
+                "Name": "CachyOS Team"
+            }
+        ],
+        "Category": "",
+        "Description": "Default CachyOS Plasma 6 Global Theme",
+        "Id": "org.cachyos.desktop",
+        "License": "GPL-2.0-or-later",
+        "Name": "CachyOS",
+        "Website": "https://cachyos.org"
+    }
+}
