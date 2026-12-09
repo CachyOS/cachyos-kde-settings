@@ -10,6 +10,9 @@ Theme=breeze-dark
 [plasmarc][Theme]
 name=default
 
+[Wallpaper]
+Image=CachyOS-North
+
 [kcminputrc][Mouse]
 cursorTheme=capitaine-cursors
 
@@ -17,5 +20,11 @@ cursorTheme=capitaine-cursors
 library=org.kde.breeze
 theme=Breeze
 
-[ksplashrc][KSplash]
-Theme=None
+[kwinrc][WindowSwitcher]
+LayoutName=thumbnail_grid
+
+[kwinrc][DesktopSwitcher]
+LayoutName=thumbnail_grid
+
+[kwinrc][Windows]
+Placement=Centered
