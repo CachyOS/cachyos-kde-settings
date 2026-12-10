@@ -20,7 +20,7 @@ if (panel.formFactor === "horizontal") {
 
 var kickoff = panel.addWidget("org.kde.plasma.kickoff");
 kickoff.currentConfigGroup = ["General"];
-kickoff.writeConfig("icon", "org.cachyos.hello");
+kickoff.writeConfig("icon", "/usr/share/icons/cachyos.svg");
 
 panel.addWidget("org.kde.plasma.pager");
 
